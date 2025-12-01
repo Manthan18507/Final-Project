@@ -19,3 +19,10 @@
     width: 350px;
     margin: 0 auto;
 }
+.Smediaicon {
+    height: 50px;
+    width: 50px;
+}
+.Smedialink {
+    text-decoration: none;
+}
